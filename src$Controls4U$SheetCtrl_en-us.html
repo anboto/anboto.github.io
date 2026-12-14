@@ -1,0 +1,527 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<HTML>
+<HEAD>	
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8">	
+<META NAME="Generator" CONTENT="U++ HTML Package">	
+<TITLE>SheetCtrl API :: Anboto</TITLE>
+<STYLE TYPE="text/css"><!--
+.A{border-collapse:collapse;table-layout:auto;border: 2px solid #000000;}
+.B{padding: 3px 5px 3px 5px;border-left: 1px solid #000000;border-top: 1px solid #000000;border-right: 1px solid #000000;border-bottom: 1px solid #000000;background-color:#800000;vertical-align:middle;}
+.C{margin:0px 0px 0px 0px;text-indent:0px;text-align:left;color:#e0e0e0;font-family:sans-serif;font-size:16pt;font-weight:bold;font-style:normal;}
+.D{margin:0px 0px 0px 0px;text-indent:0px;text-align:left;color:#000000;font-family:sans-serif;font-size:6pt;font-weight:normal;font-style:normal;}
+.E{margin:0px 0px 5px 0px;text-indent:0px;text-align:left;color:#800000;font-family:sans-serif;font-size:12pt;font-weight:bold;font-style:normal;}
+.F{color:#0000ff;font-weight:normal;}
+.G{color:#000000;font-weight:normal;}
+.H{color:#000000;}
+.I{border-collapse:collapse;table-layout:auto;border: 2px solid #808080;}
+.J{padding: 3px 5px 3px 5px;border-left: 1px solid #808080;border-top: 1px solid #808080;border-right: 1px solid #808080;border-bottom: 1px solid #808080;background-color:#C0C0C0;vertical-align:middle;}
+.K{margin:0px 0px 0px 0px;text-indent:0px;text-align:left;color:#000000;font-family:sans-serif;font-size:10pt;font-weight:bold;font-style:normal;}
+.L{margin:0px 0px 5px 0px;text-indent:0px;text-align:left;color:#000000;font-family:sans-serif;font-size:10pt;font-weight:normal;font-style:normal;}
+.M{font-weight:bold;}
+.N{margin:0px 0px 0px 57px;text-indent:0px;text-align:left;color:#000000;font-family:sans-serif;font-size:10pt;font-weight:normal;font-style:normal;}
+.O{color:#0000ff;}
+.P{color:#800000;font-weight:bold;}
+.Q{margin:0px 0px 5px 0px;text-indent:0px;text-align:left;color:#0000ff;font-family:sans-serif;font-size:10pt;font-weight:normal;font-style:normal;}
+.R{color:#000000;font-weight:bold;}
+.S{color:#800000;}
+.T{margin:0px 0px 0px 0px;text-indent:0px;text-align:left;color:#000000;font-family:sans-serif;font-size:10pt;font-weight:normal;font-style:normal;}
+a.l1         { text-decoration:none; font-size: 8pt; font-family: sans-serif; font-weight: normal; }
+a.l1:link    { color:#000000; }
+a.l1:visited { color:#000080; }
+a.l1:hover   { color:#9933CC; }
+a.l1:active  { color:#000000; }
+a.l2         { text-decoration:none; font-size: 12pt; font-family: sans-serif; font-variant: small-caps; }
+a.l2:link    { color:#0066FF; }
+a.l2:visited { color:#FF6600; }
+a.l2:hover   { color:#BC0624; }
+a.l2:active  { color:#BC0024; }
+
+-->
+</STYLE>
+<META NAME="keywords" CONTENT="anboto. library, framework, toolkit, widget, c++, visual, studio, dev-cpp, builder, ide, class, component,wxwidgets, qt, rapid, application, development, rad, mfc, linux, gui, sdl, directx, desktop"><META name="robots" content="index,follow">
+<LINK rel="alternate" type="application/rss+xml" title="SVN changes" href="svnchanges.xml">
+<LINK rel="shortcut icon" type="image/png" href="favicon.png">
+</HEAD><BODY BGCOLOR="#D2D9D2" ALINK="#800000" LINK="#000000" VLINK="#000080"><TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="100%"><TR><TD COLSPAN="3"><table width="100%" style="background-color:#B2F8FF; border:0; padding:6px 10px;"><tr><td align="left" valign="middle"><a href="index.html" style="font-family:Arial, Helvetica, sans-serif; font-size:18pt; font-weight:bold; color:#1565C0; text-decoration:none; font-variant:normal; text-transform:none;">Anboto</a></td><td align="right" valign="middle"><a href="index.html"><img src="index.html_0.png" alt="Anboto" border="0" height="40"></a></td></tr></table></TD>
+</TR>
+</TABLE>
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="100%"><TR><TD COLSPAN="3" BGCOLOR="#D2D9D2" HEIGHT="6"></TD>
+</TR>
+<TR><TD VALIGN="TOP" WIDTH="100%" BGCOLOR="#D2D9D2"><TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" BGCOLOR="#FFFFFF" WIDTH="100%" style="border-style: solid; border-width: 1px; border-color: #6E89AE;padding: 10px;;"><TR><TD><TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="100%"><TR><TD><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="A"><colgroup><col width="100%"></colgroup>
+<tr><td class="B"><p class="C">SheetCtrl</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<p id="SheetCtrl::class" class="E"><span class="F">class</span><span class="G">&nbsp;</span><span class="H">SheetCtrl</span><span class="G">&nbsp;:&nbsp;</span><span class="F">public</span><span class="G">&nbsp;</span>Ctrl</p>
+<p class="D">&nbsp;</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Constructor and dimensions</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SheetCtrl()" class="L"> <span class="M">SheetCtrl</span>()</p>
+<p class="N">Constructs an empty sheet control.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Dimensions and structure</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetDimension(int,int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetDimension</span>(int <span class="P">rows</span>, int <span class="P">cols</span>)</p>
+<p class="N">Sets the number of <span class="P">rows</span> and columns.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::Reset()" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">Reset</span>()</p>
+<p class="N">Clears data and configuration and restores defaults.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::Clear()" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">Clear</span>()</p>
+<p class="N">Removes rows while retaining columns.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::IsEmpty()" class="L"><span class="O">bool</span> <span class="M">IsEmpty</span>()</p>
+<p class="N">Returns true when the sheet has no rows.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetReadOnly(bool)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetReadOnly</span>(bool <span class="P">b</span> = true)</p>
+<p class="N">Enables or disables editing of the sheet.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::RowSelectionMode(bool)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">RowSelectionMode</span>(bool <span class="P">enable</span> = true)</p>
+<p class="N">Selects entire rows instead of individual cell ranges.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::IsRowSelectionMode()const" class="Q">bool<span class="H"> </span><span class="R">IsRowSelectionMode</span><span class="H">() </span>const</p>
+<p class="N">Returns whether row-selection mode is active.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetRowCount()const" class="Q">int<span class="H"> </span><span class="R">GetRowCount</span><span class="H">() </span>const</p>
+<p class="N">Returns the number of rows.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetColumnCount()const" class="Q">int<span class="H"> </span><span class="R">GetColumnCount</span><span class="H">() </span>const</p>
+<p class="N">Returns the number of columns.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AddColumn(const String&,int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">AddColumn</span>(const String&amp; <span class="P">header</span>, int <span class="P">width</span> = 80)</p>
+<p class="N">Appends a column with a <span class="P">header</span> and <span class="P">width</span>.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AddRow(const String&)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">AddRow</span>(const String&amp; <span class="P">header</span> = String())</p>
+<p class="N">Appends a row with an optional <span class="P">header</span>.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetVirtualRowCount(int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetVirtualRowCount</span>(int <span class="P">rows</span>)</p>
+<p class="N">Sets the number of <span class="P">rows</span> provided by the virtual data source.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetVirtualDataGetter(Function<Value(int, int)>)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetVirtualDataGetter</span>(Function&lt;Value(int, int)&gt; <span class="P">getter</span>)</p>
+<p class="N">Supplies a callback to read virtual cell values.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetVirtualDataSetter(Function<bool(int, int, const Value&)>)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetVirtualDataSetter</span>(Function&lt;bool(int, int, const Value&amp;)&gt; <span class="P">setter</span>)</p>
+<p class="N">Supplies a callback to accept or reject virtual cell edits.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::DisableVirtualData()" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">DisableVirtualData</span>()</p>
+<p class="N">Disables virtual data mode.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::IsVirtual()const" class="Q">bool<span class="H"> </span><span class="R">IsVirtual</span><span class="H">() </span>const</p>
+<p class="N">Returns whether virtual data mode is enabled.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::InsertRows(int,int)" class="L"><span class="O">bool</span> <span class="M">InsertRows</span>(int <span class="P">beforeRow</span>, int <span class="P">count</span> = 1)</p>
+<p class="N">Inserts rows before the specified row; returns success.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AppendRows(int)" class="L"><span class="O">bool</span> <span class="M">AppendRows</span>(int <span class="P">count</span> = 1)</p>
+<p class="N">Performs the append rows operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::RemoveRows(int,int)" class="L"><span class="O">bool</span> <span class="M">RemoveRows</span>(int <span class="P">firstRow</span>, int <span class="P">count</span> = 1)</p>
+<p class="N">Removes a range of rows; returns success.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::InsertColumns(int,int)" class="L"><span class="O">bool</span> <span class="M">InsertColumns</span>(int <span class="P">beforeCol</span>, int <span class="P">count</span> = 1)</p>
+<p class="N">Inserts columns before the specified column; returns success.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AppendColumns(int)" class="L"><span class="O">bool</span> <span class="M">AppendColumns</span>(int <span class="P">count</span> = 1)</p>
+<p class="N">Performs the append columns operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::RemoveColumns(int,int)" class="L"><span class="O">bool</span> <span class="M">RemoveColumns</span>(int <span class="P">firstCol</span>, int <span class="P">count</span> = 1)</p>
+<p class="N">Removes a range of columns; returns success.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AllowRowInsertDelete(bool)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">AllowRowInsertDelete</span>(bool <span class="P">enable</span> = true)</p>
+<p class="N">Performs the allow row insert delete operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AllowColumnInsertDelete(bool)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">AllowColumnInsertDelete</span>(bool <span class="P">enable</span> = true)</p>
+<p class="N">Performs the allow column insert delete operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::IsRowInsertDeleteAllowed()const" class="Q">bool<span class="H"> </span><span class="R">IsRowInsertDeleteAllowed</span><span class="H">() </span>const</p>
+<p class="N">Returns whether row insertion and deletion are enabled.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::IsColumnInsertDeleteAllowed()const" class="Q">bool<span class="H"> </span><span class="R">IsColumnInsertDeleteAllowed</span><span class="H">() </span>const</p>
+<p class="N">Returns whether column insertion and deletion are enabled.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="SheetCtrl::WhenStructureChanged1" class="Q">Event&lt;&gt; WhenStructureChanged</p>
+<p class="N">Performs the &nbsp;operation.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Cells</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::operator()(int,int)" class="L"><span class="O">CellRef</span> <span class="M">operator()</span>(int <span class="P">row</span>, int <span class="P">col</span>)</p>
+<p class="N">Accesses a cell by zero-based <span class="P">row</span> and column. Mutable access returns a writable proxy; const access returns Value.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::operator()(int,int)const" class="Q">Value<span class="H"> </span><span class="R">operator()</span><span class="H">(int </span><span class="P">row</span><span class="H">, int </span><span class="P">col</span><span class="H">) </span>const</p>
+<p class="N">Accesses a cell by zero-based <span class="P">row</span> and column. Mutable access returns a writable proxy; const access returns Value.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetCellDisplayedText(int,int)const" class="Q">String<span class="H"> </span><span class="R">GetCellDisplayedText</span><span class="H">(int </span><span class="P">row</span><span class="H">, int </span><span class="P">col</span><span class="H">) </span>const</p>
+<p class="N">Returns the text displayed for a cell, after formatting.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Cursor and selection</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetCursor()const" class="Q">Point<span class="H"> </span><span class="R">GetCursor</span><span class="H">() </span>const</p>
+<p class="N">Returns the current cell position.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetCursorRow()const" class="Q">int<span class="H"> </span><span class="R">GetCursorRow</span><span class="H">() </span>const</p>
+<p class="N">Returns the current row index.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetCursorCol()const" class="Q">int<span class="H"> </span><span class="R">GetCursorCol</span><span class="H">() </span>const</p>
+<p class="N">Returns the current column index.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetCursor(int,int)" class="L"><span class="O">void</span> <span class="M">SetCursor</span>(int <span class="P">row</span>, int <span class="P">col</span>)</p>
+<p class="N">Moves the active cell cursor.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetCursor(Point)" class="L"><span class="O">void</span> <span class="M">SetCursor</span>(Point <span class="P">p</span>)</p>
+<p class="N">Moves the active cell cursor.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetSelection()const" class="Q">Rect<span class="H"> </span><span class="R">GetSelection</span><span class="H">() </span>const</p>
+<p class="N">Returns the selected rectangle.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetSelection(int,int,int,int)" class="L"><span class="O">void</span> <span class="M">SetSelection</span>(int <span class="P">top</span>, int <span class="P">left</span>, int <span class="P">bottom</span>, int <span class="P">right</span>)</p>
+<p class="N">Sets the selected rectangle.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetSelection(const Rect&)" class="L"><span class="O">void</span> <span class="M">SetSelection</span>(const Rect&amp; <span class="P">r</span>)</p>
+<p class="N">Sets the selected rectangle.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::ClearSelection()" class="L"><span class="O">void</span> <span class="M">ClearSelection</span>()</p>
+<p class="N">Clears the selection.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::FillDown()" class="L"><span class="O">void</span> <span class="M">FillDown</span>()</p>
+<p class="N">Fills selected cells downward.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::FillRight()" class="L"><span class="O">void</span> <span class="M">FillRight</span>()</p>
+<p class="N">Fills selected cells to the right.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Headers</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColHeader(int,const String&)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColHeader</span>(int <span class="P">col</span>, const String&amp; <span class="P">title</span>)</p>
+<p class="N">Sets the <span class="P">title</span> of a column.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetColHeader(int)const" class="Q">String<span class="H"> </span><span class="R">GetColHeader</span><span class="H">(int </span><span class="P">col</span><span class="H">) </span>const</p>
+<p class="N">Returns the col header.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetRowHeader(int,const String&)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetRowHeader</span>(int <span class="P">row</span>, const String&amp; <span class="P">title</span>)</p>
+<p class="N">Sets the <span class="P">title</span> of a <span class="P">row</span>.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetRowHeader(int)const" class="Q">String<span class="H"> </span><span class="R">GetRowHeader</span><span class="H">(int </span><span class="P">row</span><span class="H">) </span>const</p>
+<p class="N">Returns the row header.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::ShowRowHeader(bool)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">ShowRowHeader</span>(bool <span class="P">show</span>)</p>
+<p class="N">Shows or hides row headers.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetHeaderColWidth(int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetHeaderColWidth</span>(int <span class="P">width</span>)</p>
+<p class="N">Sets the header col width.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetHeaderRowHeight(int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetHeaderRowHeight</span>(int <span class="P">height</span>)</p>
+<p class="N">Sets the header row height.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="SheetCtrl::WhenColHeaderClick1" class="Q">Event&lt;int&gt; WhenColHeaderClick</p>
+<p class="N">Performs the &nbsp;operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="SheetCtrl::WhenRowHeaderClick1" class="Q">Event&lt;int&gt; WhenRowHeaderClick</p>
+<p class="N">Performs the &nbsp;operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetCopyWithHeaders(bool)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetCopyWithHeaders</span>(bool <span class="P">enable</span> = true)</p>
+<p class="N">Sets the copy with headers.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetCopyWithHeaders()const" class="Q">bool<span class="H"> </span><span class="R">GetCopyWithHeaders</span><span class="H">() </span>const</p>
+<p class="N">Returns whether copied data includes headers.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Row and column sizes</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColWidth(int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColWidth</span>(int <span class="P">width</span>)</p>
+<p class="N">Sets a default or individual column <span class="P">width</span>.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetRowHeight(int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetRowHeight</span>(int <span class="P">height</span>)</p>
+<p class="N">Sets a default or individual row <span class="P">height</span>.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColWidth(int,int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColWidth</span>(int <span class="P">col</span>, int <span class="P">width</span>)</p>
+<p class="N">Sets a default or individual column <span class="P">width</span>.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetRowHeight(int,int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetRowHeight</span>(int <span class="P">row</span>, int <span class="P">height</span>)</p>
+<p class="N">Sets a default or individual <span class="P">row</span> <span class="P">height</span>.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetColWidth(int)const" class="Q">int<span class="H"> </span><span class="R">GetColWidth</span><span class="H">(int </span><span class="P">col</span><span class="H">) </span>const</p>
+<p class="N">Returns the col width.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetRowHeight(int)const" class="Q">int<span class="H"> </span><span class="R">GetRowHeight</span><span class="H">(int </span><span class="P">row</span><span class="H">) </span>const</p>
+<p class="N">Returns the row height.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AutoSizeColumn(int,int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">AutoSizeColumn</span>(int <span class="P">col</span>, int <span class="P">maxWidth</span> = 400)</p>
+<p class="N">Automatically sizes a column up to <span class="P">maxWidth</span>.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AutoSizeColumns(int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">AutoSizeColumns</span>(int <span class="P">maxWidth</span> = 400)</p>
+<p class="N">Automatically sizes all columns up to <span class="P">maxWidth</span>.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AutoSizeRowHeader()" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">AutoSizeRowHeader</span>()</p>
+<p class="N">Automatically adjusts the row header size.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetAvailableWidth()const" class="Q">int<span class="H"> </span><span class="R">GetAvailableWidth</span><span class="H">() </span>const</p>
+<p class="N">Returns the available width for sheet columns.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::FitColumns(int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">FitColumns</span>(int <span class="P">visibleColumns</span>)</p>
+<p class="N">Fits a specified number of visible columns to available width.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::LockColumns(bool)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">LockColumns</span>(bool <span class="P">lock</span> = true)</p>
+<p class="N">Keeps the first {count} columns fixed while scrolling.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::LockRows(bool)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">LockRows</span>(bool <span class="P">lock</span> = true)</p>
+<p class="N">Keeps the first {count} rows fixed while scrolling.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AreColumnsLocked()const" class="Q">bool<span class="H"> </span><span class="R">AreColumnsLocked</span><span class="H">() </span>const</p>
+<p class="N">Performs the are columns locked operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AreRowsLocked()const" class="Q">bool<span class="H"> </span><span class="R">AreRowsLocked</span><span class="H">() </span>const</p>
+<p class="N">Performs the are rows locked operation.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Column identification</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::FindColumn(const String&)const" class="Q">int<span class="H"> </span><span class="R">FindColumn</span><span class="H">(const String&amp; </span><span class="P">name</span><span class="H">) </span>const</p>
+<p class="N">Performs the find column operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColumnId(int,const String&)" class="L"><span class="O">bool</span> <span class="M">SetColumnId</span>(int <span class="P">col</span>, const String&amp; <span class="P">id</span>)</p>
+<p class="N">Sets the column id.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetColumnId(int)const" class="Q">String<span class="H"> </span><span class="R">GetColumnId</span><span class="H">(int </span><span class="P">col</span><span class="H">) </span>const</p>
+<p class="N">Returns the column id.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::FindColumnId(const String&)const" class="Q">int<span class="H"> </span><span class="R">FindColumnId</span><span class="H">(const String&amp; </span><span class="P">id</span><span class="H">) </span>const</p>
+<p class="N">Performs the find column id operation.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Formatting</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetCellAlign(int,int,int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetCellAlign</span>(int <span class="P">row</span>, int <span class="P">col</span>, int <span class="P">align</span>)</p>
+<p class="N">Sets the cell align.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColAlign(int,int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColAlign</span>(int <span class="P">col</span>, int <span class="P">align</span>)</p>
+<p class="N">Sets the col align.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColAlign(int)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColAlign</span>(int <span class="P">align</span>)</p>
+<p class="N">Sets the col align.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetCellFormat(int,int,const String&)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetCellFormat</span>(int <span class="P">row</span>, int <span class="P">col</span>, const String&amp; <span class="P">pattern</span>)</p>
+<p class="N">Sets a cell display format string.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColFormat(int,const String&)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColFormat</span>(int <span class="P">col</span>, const String&amp; <span class="P">pattern</span>)</p>
+<p class="N">Sets a column display format string.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColFormat(const String&)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColFormat</span>(const String&amp; <span class="P">pattern</span>)</p>
+<p class="N">Sets a column display format string.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetCellFormatter(int,int,Function<String(const Value&)>)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetCellFormatter</span>(int <span class="P">row</span>, int <span class="P">col</span>, Function&lt;String(const Value&amp;)&gt; <span class="P">formatter</span>)</p>
+<p class="N">Sets a callback for formatting a cell value as text.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColFormatter(int,Function<String(const Value&)>)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColFormatter</span>(int <span class="P">col</span>, Function&lt;String(const Value&amp;)&gt; <span class="P">formatter</span>)</p>
+<p class="N">Sets a callback for formatting column values as text.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColFormatter(Function<String(const Value&)>)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColFormatter</span>(Function&lt;String(const Value&amp;)&gt; <span class="P">formatter</span>)</p>
+<p class="N">Sets a callback for formatting column values as text.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetCellPainter(int,int,Function<void(Draw&, const Rect&, const Value&)>)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetCellPainter</span>(int <span class="P">row</span>, int <span class="P">col</span>, Function&lt;void(Draw&amp;, const Rect&amp;, const Value&amp;)&gt; <span class="P">painter</span>)</p>
+<p class="N">Sets a custom cell painting callback.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColPainter(int,Function<void(Draw&, const Rect&, const Value&)>)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColPainter</span>(int <span class="P">col</span>, Function&lt;void(Draw&amp;, const Rect&amp;, const Value&amp;)&gt; <span class="P">painter</span>)</p>
+<p class="N">Sets a custom column painting callback.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColPainter(Function<void(Draw&, const Rect&, const Value&)>)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColPainter</span>(Function&lt;void(Draw&amp;, const Rect&amp;, const Value&amp;)&gt; <span class="P">painter</span>)</p>
+<p class="N">Sets a custom column painting callback.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetFont(Font)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetFont</span>(Font <span class="P">font</span>)</p>
+<p class="N">Sets the font.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::GetFont()const" class="Q">Font<span class="H"> </span><span class="R">GetFont</span><span class="H">() </span>const</p>
+<p class="N">Returns the font.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Read-only cells and columns</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetCellReadOnly(int,int,bool)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetCellReadOnly</span>(int <span class="P">row</span>, int <span class="P">col</span>, bool <span class="P">readOnly</span> = true)</p>
+<p class="N">Makes a cell read-only or editable.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColReadOnly(int,bool)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">SetColReadOnly</span>(int <span class="P">col</span>, bool <span class="P">readOnly</span> = true)</p>
+<p class="N">Makes a column read-only or editable.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::IsCellReadOnly(int,int)const" class="Q">bool<span class="H"> </span><span class="R">IsCellReadOnly</span><span class="H">(int </span><span class="P">row</span><span class="H">, int </span><span class="P">col</span><span class="H">) </span>const</p>
+<p class="N">Returns whether cell read only is enabled.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Scrolling</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::ScrollColumns(int)" class="L"><span class="O">void</span> <span class="M">ScrollColumns</span>(int <span class="P">count</span>)</p>
+<p class="N">Scrolls <span class="P">count</span> columns to the right.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::ScrollRows(int)" class="L"><span class="O">void</span> <span class="M">ScrollRows</span>(int <span class="P">count</span>)</p>
+<p class="N">Scrolls <span class="P">count</span> rows downward.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Undo / redo</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::CanUndo()const" class="Q">bool<span class="H"> </span><span class="R">CanUndo</span><span class="H">() </span>const</p>
+<p class="N">Returns whether an edit can be undone.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::CanRedo()const" class="Q">bool<span class="H"> </span><span class="R">CanRedo</span><span class="H">() </span>const</p>
+<p class="N">Returns whether an undone edit can be reapplied.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::ClearHistory()" class="L"><span class="O">void</span> <span class="M">ClearHistory</span>()</p>
+<p class="N">Clears undo and redo history.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::Undo()" class="L"><span class="O">void</span> <span class="M">Undo</span>()</p>
+<p class="N">Replays the previous change in reverse.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::Redo()" class="L"><span class="O">void</span> <span class="M">Redo</span>()</p>
+<p class="N">Reapplies an undone change.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Validation and notifications</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::bool(int,int,const Value&,const CellReader&,String&)" class="L"><span class="O">Function&lt;</span> <span class="M">bool</span>(int <span class="P">row</span>, int <span class="P">col</span>, const Value&amp; <span class="P">proposedValue</span>, const CellReader&amp; <span class="P">proposedGrid</span>, String&amp; <span class="P">error</span>) &gt; WhenValidateCell</p>
+<p class="N">Performs the bool operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::void(,,const Value&)" class="L"><span class="O">Function&lt;</span> <span class="M">void</span>(<span class="S">int</span>, <span class="S">int</span>, const Value&amp;) &gt; WhenCellEdited</p>
+<p class="N">Performs the void operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::void(,)" class="L"><span class="O">Function&lt;</span> <span class="M">void</span>(<span class="S">int</span>, <span class="S">int</span>) &gt; WhenRowsRemoved</p>
+<p class="N">Performs the void operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="SheetCtrl::WhenPaste1" class="Q">WhenPaste</p>
+<p class="N">Performs the &nbsp;operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetCellClipboardParser(int,int,Function<bool(const String&, Value&)>)" class="L"><span class="O">void</span> <span class="M">SetCellClipboardParser</span>(int <span class="P">row</span>, int <span class="P">col</span>, Function&lt;bool(const String&amp;, Value&amp;)&gt; <span class="P">parser</span>)</p>
+<p class="N">Assigns a <span class="P">parser</span> for clipboard input to a cell editor.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Data access</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::InputData(const Container&,bool)" class="L"><span class="O">template &lt;class Container&gt; SheetCtrl&amp;</span> <span class="M">InputData</span>(const Container&amp; <span class="P">data</span>, bool <span class="P">rowMajor</span> = true)</p>
+<p class="N">Copies values from a container into the sheet.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::OutputData(Container&,bool)const" class="Q">template &lt;class Container&gt; void<span class="H"> </span><span class="R">OutputData</span><span class="H">(Container&amp; </span><span class="P">data</span><span class="H">, bool </span><span class="P">rowMajor</span><span class="H"> = true) </span>const</p>
+<p class="N">Copies sheet values to a container.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::CopyData(const SheetCtrl&)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">CopyData</span>(const SheetCtrl&amp; <span class="P">src</span>)</p>
+<p class="N">Copies data from another SheetCtrl.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::void(,PasteClip&)" class="L"><span class="O">Function&lt;</span> <span class="M">void</span>(<span class="P">Point</span>, PasteClip&amp;) &gt; WhenExternalDrop</p>
+<p class="N">Performs the void operation.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Drag and drop</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::RowDragDrop(bool)" class="L"><span class="O">SheetCtrl&amp;</span> <span class="M">RowDragDrop</span>(bool <span class="P">enable</span> = true)</p>
+<p class="N">Performs the row drag drop operation.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::IsRowDragDrop()const" class="Q">bool<span class="H"> </span><span class="R">IsRowDragDrop</span><span class="H">() </span>const</p>
+<p class="N">Returns whether row drag drop is enabled.</p>
+<p class="D">&nbsp;</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr><td width="100%"><table width="100%" class="I"><colgroup><col width="100%"></colgroup>
+<tr><td class="J"><p class="K">Editors</p>
+</td>
+</tr>
+</table></td>
+</tr></table>
+<p class="D">&nbsp;</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::AddEditor(int&)" class="L"><span class="O">template &lt;class T&gt; T&amp;</span> <span class="M">AddEditor</span>(int&amp; <span class="P">id</span>)</p>
+<p class="N">Creates and registers an editor control of type T.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetCellEditor(int,int)" class="L"><span class="O">template &lt;class T&gt; T&amp;</span> <span class="M">SetCellEditor</span>(int <span class="P">row</span>, int <span class="P">col</span>)</p>
+<p class="N">Installs a control of type T for one cell and returns it.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColEditor(int)" class="L"><span class="O">template &lt;class T&gt; T&amp;</span> <span class="M">SetColEditor</span>(int <span class="P">col</span>)</p>
+<p class="N">Installs a control of type T for a column and returns it.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetColEditor()" class="L"><span class="O">template &lt;class T&gt; T&amp;</span> <span class="M">SetColEditor</span>()</p>
+<p class="N">Installs a control of type T for a column and returns it.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::SetEditor()" class="L"><span class="O">template &lt;class T&gt; T&amp;</span> <span class="M">SetEditor</span>()</p>
+<p class="N">Sets the default editor type and returns it.</p>
+<hr><p class="D">&nbsp;</p>
+<p id="Upp::SheetCtrl::Jsonize(JsonIO&)" class="L"><span class="O">void</span> <span class="M">Jsonize</span>(<a href="JsonIO"><u>JsonIO&amp;</u></a> <span class="P">json</span>)</p>
+<p class="N">Serializes or deserializes the control through <span class="S">json</span>.</p>
+<p class="T">&nbsp;</p>
+</TD>
+</TR>
+</TABLE>
+</TD>
+</TR>
+</TABLE>
+</TD>
+</TR>
+</TABLE>
+</BODY>
